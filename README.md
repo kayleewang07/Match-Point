@@ -1,6 +1,6 @@
 # Match Point: BWF Upset Prediction & Scouting
 
-**[▶ Play the live demo](https://kayleewang07.github.io/bwf-match-point/)** · *(link goes live once GitHub Pages is enabled; see [Publishing](#publishing))*
+**[▶ Play the live demo](https://kayleewang07.github.io/bwf-match-point/)**: pick five matches from a real 2025 tournament day, then see how you did against Elo and the model.
 
 [![Pick Five results screen](docs/assets/results-screenshot.png)](https://kayleewang07.github.io/bwf-match-point/)
 
@@ -206,7 +206,7 @@ how much the model disagrees with Elo, not by its result.
   could foresee.
 
 ## Publishing
-The repo is local only. To publish it as a public GitHub repo with the demo on GitHub Pages:
+The demo is served by GitHub Pages from `main` → `/docs`. To publish your own fork the same way:
 
 ```bash
 gh repo create bwf-match-point --public --source=. --remote=origin --push
@@ -228,3 +228,8 @@ git push -u origin main
 ```
 
 Résumé bullet and interview walkthrough: [`reports/interview_walkthrough.md`](reports/interview_walkthrough.md).
+
+## License
+Code: [MIT](LICENSE). Match data is **not** covered by this license: results belong to the Badminton World
+Federation and are used via [SahilMotyar/bwf-match-data](https://github.com/SahilMotyar/bwf-match-data);
+see [Data source and coverage](#data-source-and-coverage).
