@@ -1,0 +1,76 @@
+date,discipline,tournament,tier,round,host_location,team1,team2,winner,score,team1_at_home,team2_at_home
+2020-03-03,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha04 PLAYER,Alpha06 PLAYER,2,9-21 21-13 17-21,False,False
+2020-03-03,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha10 PLAYER,Alpha00 PLAYER,2,11-21 19-21,False,False
+2020-03-03,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha01 PLAYER,Alpha03 PLAYER,1,21-13 21-14,False,False
+2020-03-03,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha08  PLAYER,Alpha07 PLAYER,2,19-21 21-12 19-21,False,False
+2020-03-03,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha02 PLAYER,Alpha05 PLAYER,1,21-18 21-15,False,False
+2020-03-03,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha09 PLAYER,Alpha11 PLAYER,1,21-9 21-14,False,False
+2020-03-03,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha09 PLAYER,Alpha11 PLAYER,1,21-9 21-14,False,False
+2020-03-03,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha04 PLAYER,Alpha99 NEWCOMER,2,9-21 21-13 17-21,False,False
+2020-03-04,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha07 PLAYER,Alpha02 PLAYER,2,10-21 16-21,False,False
+2020-03-04,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha11 PLAYER,Alpha00 PLAYER,1,21-15 4-2,False,False
+2020-03-04,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha03 PLAYER,Alpha05 PLAYER,1,21-10 14-21 21-19,False,False
+2020-03-04,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha10 PLAYER,Alpha04 PLAYER,2,18-21 21-13 9-21,False,False
+2020-03-04,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha08 PLAYER,Alpha01 PLAYER,2,15-21 18-21,False,False
+2020-03-04,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha06 PLAYER,Alpha09 PLAYER,1,21-9 21-8,False,False
+2020-03-05,MS,Fixture Open,Grand Prix,QF,"Testville, Freedonia",Alpha07 PLAYER,Alpha00 PLAYER,2,15-21 14-21,False,False
+2020-03-05,MS,Fixture Open,Grand Prix,QF,"Testville, Freedonia",Alpha03 PLAYER,Alpha10 PLAYER,1,21-13 21-17,False,False
+2020-03-05,MS,Fixture Open,Grand Prix,QF,"Testville, Freedonia",Alpha05 PLAYER,Alpha11 PLAYER,2,9-21 8-21,False,False
+2020-03-05,MS,Fixture Open,Grand Prix,QF,"Testville, Freedonia",Alpha01 PLAYER,Alpha06 PLAYER,1,21-16 9-21 21-15,False,False
+2020-03-05,MS,Fixture Open,Grand Prix,QF,"Testville, Freedonia",Alpha09 PLAYER,Alpha02 PLAYER,2,13-21 21-19 15-21,False,False
+2020-03-05,MS,Fixture Open,Grand Prix,QF,"Testville, Freedonia",Alpha04 PLAYER,Alpha08 PLAYER,1,21-18 21-14,False,False
+2020-06-09,MS,Test Masters 2020,BWF Tour Super 100,Q Qual. R16,"Sampleton, Sylvania",Alpha06 PLAYER,Alpha02 PLAYER,2,19-21 12-21,False,False
+2020-06-09,MS,Test Masters 2020,BWF Tour Super 100,Q Qual. R16,"Sampleton, Sylvania",Alpha08 PLAYER,Alpha11 PLAYER,1,21-19 21-18,False,False
+2020-06-09,MS,Test Masters 2020,BWF Tour Super 100,Q Qual. R16,"Sampleton, Sylvania",Alpha03 PLAYER,Alpha04 PLAYER,1,21-13 21-11,False,False
+2020-06-09,MS,Test Masters 2020,BWF Tour Super 100,Q Qual. R16,"Sampleton, Sylvania",Alpha10 PLAYER,Alpha01 PLAYER,2,16-21 12-21,False,False
+2020-06-09,MS,Test Masters 2020,BWF Tour Super 100,Q Qual. R16,"Sampleton, Sylvania",Alpha07 PLAYER,Alpha09 PLAYER,1,21-12 21-19,False,False
+2020-06-09,MS,Test Masters 2020,BWF Tour Super 100,Q Qual. R16,"Sampleton, Sylvania",Alpha05 PLAYER,Alpha00 PLAYER,2,8-21 14-21,False,False
+2020-06-10,MS,Test Masters 2020,BWF Tour Super 100,R16,"Sampleton, Sylvania",Alpha10 PLAYER,Alpha03 PLAYER,2,17-21 12-21,False,False
+2020-06-10,MS,Test Masters 2020,BWF Tour Super 100,R16,"Sampleton, Sylvania",Alpha02 PLAYER,Alpha09 PLAYER,1,21-19 16-21 21-17,False,False
+2020-06-10,MS,Test Masters 2020,BWF Tour Super 100,R16,"Sampleton, Sylvania",Alpha11 PLAYER,Alpha07 PLAYER,1,21-18 21-17,False,False
+2020-06-10,MS,Test Masters 2020,BWF Tour Super 100,R16,"Sampleton, Sylvania",Alpha06 PLAYER,Alpha00 PLAYER,1,21-13 17-21 21-19,False,False
+2020-06-10,MS,Test Masters 2020,BWF Tour Super 100,R16,"Sampleton, Sylvania",Alpha04 PLAYER,Alpha05 PLAYER,2,14-21 10-21,False,False
+2020-06-10,MS,Test Masters 2020,BWF Tour Super 100,R16,"Sampleton, Sylvania",Alpha01 PLAYER,Alpha08 PLAYER,1,21-10 21-12,False,False
+2020-06-11,MS,Test Masters 2020,BWF Tour Super 100,QF,"Sampleton, Sylvania",Alpha04 PLAYER,Alpha11 PLAYER,1,21-17 16-21 21-14,False,False
+2020-06-11,MS,Test Masters 2020,BWF Tour Super 100,QF,"Sampleton, Sylvania",Alpha08 PLAYER,Alpha00 PLAYER,2,14-21 21-12 12-21,False,False
+2020-06-11,MS,Test Masters 2020,BWF Tour Super 100,QF,"Sampleton, Sylvania",Alpha01 PLAYER,Alpha09 PLAYER,2,10-21 13-21,False,False
+2020-06-11,MS,Test Masters 2020,BWF Tour Super 100,QF,"Sampleton, Sylvania",Alpha05 PLAYER,Alpha06 PLAYER,1,21-16 11-21 21-17,False,False
+2020-06-11,MS,Test Masters 2020,BWF Tour Super 100,QF,"Sampleton, Sylvania",Alpha10 PLAYER,Alpha07 PLAYER,2,17-21 21-9 15-21,False,False
+2020-06-11,MS,Test Masters 2020,BWF Tour Super 100,QF,"Sampleton, Sylvania",Alpha02 PLAYER,Alpha03 PLAYER,2,15-21 12-21,False,False
+2021-03-02,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha07 PLAYER,Alpha01 PLAYER,2,13-21 15-21,False,False
+2021-03-02,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha11 PLAYER,Alpha10 PLAYER,1,21-17 13-21 21-10,False,False
+2021-03-02,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha04 PLAYER,Alpha00 PLAYER,2,15-21 16-21,False,False
+2021-03-02,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha08 PLAYER,Alpha09 PLAYER,1,21-8 16-21 21-17,False,False
+2021-03-02,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha05 PLAYER,Alpha06 PLAYER,2,19-21 18-21,False,False
+2021-03-02,MS,Fixture Open,Grand Prix,Q Qual. R16,"Testville, Freedonia",Alpha03 PLAYER,Alpha02 PLAYER,2,18-21 21-14 17-21,False,False
+2021-03-03,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha03 PLAYER,Alpha01 PLAYER,1,21-15 9-21 21-8,False,False
+2021-03-03,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha10 PLAYER,Alpha11 PLAYER,1,21-18 14-21 21-15,False,False
+2021-03-03,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha02 PLAYER,Alpha00 PLAYER,2,17-21 21-10 10-21,False,False
+2021-03-03,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha07 PLAYER,Alpha09 PLAYER,1,21-10 21-17,False,False
+2021-03-03,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha04 PLAYER,Alpha05 PLAYER,2,8-21 21-8 14-21,False,False
+2021-03-03,MS,Fixture Open,Grand Prix,R16,"Testville, Freedonia",Alpha06 PLAYER,Alpha08 PLAYER,1,21-12 21-11,False,False
+2021-03-04,MS,Fixture Open,Grand Prix,QF,"Testville, Freedonia",Alpha01 PLAYER,Alpha11 PLAYER,1,21-18 21-12,False,False
+2021-03-04,MS,Fixture Open,Grand Prix,QF,"Testville, Freedonia",Alpha10 PLAYER,Alpha00 PLAYER,2,15-21 13-21,False,False
+2021-03-04,MS,Fixture Open,Grand Prix,QF,"Testville, Freedonia",Alpha08 PLAYER,Alpha03 PLAYER,2,15-21 21-16 17-21,False,False
+2021-03-04,MS,Fixture Open,Grand Prix,QF,"Testville, Freedonia",Alpha05 PLAYER,Alpha04 PLAYER,1,21-11 18-21 21-13,False,False
+2021-03-04,MS,Fixture Open,Grand Prix,QF,"Testville, Freedonia",Alpha09 PLAYER,Alpha06 PLAYER,1,21-18 21-13,False,False
+2021-03-04,MS,Fixture Open,Grand Prix,QF,"Testville, Freedonia",Alpha02 PLAYER,Alpha07 PLAYER,1,21-15 21-15,False,False
+2021-06-08,MS,Test Masters 2021,BWF Tour Super 100,Q Qual. R16,"Sampleton, Sylvania",Alpha10 PLAYER,Alpha01 PLAYER,2,9-21 21-14 12-21,False,False
+2021-06-08,MS,Test Masters 2021,BWF Tour Super 100,Q Qual. R16,"Sampleton, Sylvania",Alpha07 PLAYER,Alpha05 PLAYER,2,11-21 10-21,False,False
+2021-06-08,MS,Test Masters 2021,BWF Tour Super 100,Q Qual. R16,"Sampleton, Sylvania",Alpha02 PLAYER,Alpha09 PLAYER,1,21-18 21-13,False,False
+2021-06-08,MS,Test Masters 2021,BWF Tour Super 100,Q Qual. R16,"Sampleton, Sylvania",Alpha08 PLAYER,Alpha06 PLAYER,1,21-17 14-21 21-18,False,False
+2021-06-08,MS,Test Masters 2021,BWF Tour Super 100,Q Qual. R16,"Sampleton, Sylvania",Alpha03 PLAYER,Alpha00 PLAYER,1,21-11 18-21 21-9,False,False
+2021-06-08,MS,Test Masters 2021,BWF Tour Super 100,Q Qual. R16,"Sampleton, Sylvania",Alpha04 PLAYER,Alpha11 PLAYER,1,21-15 21-8,False,False
+2021-06-09,MS,Test Masters 2021,BWF Tour Super 100,R16,"Sampleton, Sylvania",Alpha00 PLAYER,Alpha09 PLAYER,1,21-18 13-21 21-9,False,False
+2021-06-09,MS,Test Masters 2021,BWF Tour Super 100,R16,"Sampleton, Sylvania",Alpha03 PLAYER,Alpha02 PLAYER,2,14-21 21-17 18-21,False,False
+2021-06-09,MS,Test Masters 2021,BWF Tour Super 100,R16,"Sampleton, Sylvania",Alpha04 PLAYER,Alpha07 PLAYER,1,21-16 21-10,False,False
+2021-06-09,MS,Test Masters 2021,BWF Tour Super 100,R16,"Sampleton, Sylvania",Alpha11 PLAYER,Alpha06 PLAYER,2,14-21 11-21,False,False
+2021-06-09,MS,Test Masters 2021,BWF Tour Super 100,R16,"Sampleton, Sylvania",Alpha10 PLAYER,Alpha08 PLAYER,2,11-21 21-15 18-21,False,False
+2021-06-09,MS,Test Masters 2021,BWF Tour Super 100,R16,"Sampleton, Sylvania",Alpha05 PLAYER,Alpha01 PLAYER,1,21-8 21-17,False,False
+2021-06-10,MS,Test Masters 2021,BWF Tour Super 100,QF,"Sampleton, Sylvania",Alpha04 PLAYER,Alpha11 PLAYER,1,21-15 15-21 21-17,False,False
+2021-06-10,MS,Test Masters 2021,BWF Tour Super 100,QF,"Sampleton, Sylvania",Alpha05 PLAYER,Alpha00 PLAYER,2,9-21 12-21,False,False
+2021-06-10,MS,Test Masters 2021,BWF Tour Super 100,QF,"Sampleton, Sylvania",Alpha01 PLAYER,Alpha10 PLAYER,1,21-12 21-18,False,False
+2021-06-10,MS,Test Masters 2021,BWF Tour Super 100,QF,"Sampleton, Sylvania",Alpha08 PLAYER,Alpha09 PLAYER,1,21-19 21-14,False,False
+2021-06-10,MS,Test Masters 2021,BWF Tour Super 100,QF,"Sampleton, Sylvania",Alpha07 PLAYER,Alpha03 PLAYER,2,8-21 17-21,False,False
+2021-06-10,MS,Test Masters 2021,BWF Tour Super 100,QF,"Sampleton, Sylvania",Alpha02 PLAYER,Alpha06 PLAYER,2,17-21 9-21,False,False
+2021-06-10,MS,Test Masters 2021,BWF Tour Super 100,Q Qual. R16,"Testville, Freedonia",Alpha98 DEBUT,Alpha97 DEBUT,2,9-21 21-13 17-21,False,False

@@ -1,0 +1,147 @@
+{
+  "challenger": "gbt",
+  "selection_rule": "lowest validation-season log loss among tuned logreg and gbt (fit on train seasons)",
+  "tuned": {
+    "elo": {
+      "params": null,
+      "valid": {
+        "log_loss": 0.5651203400889947,
+        "brier": 0.19286865602056139,
+        "n": 6380
+      }
+    },
+    "logreg": {
+      "params": {
+        "C": 0.003
+      },
+      "valid": {
+        "log_loss": 0.5578129957382851,
+        "brier": 0.18953847558942127,
+        "n": 6380
+      }
+    },
+    "gbt": {
+      "params": {
+        "learning_rate": 0.08,
+        "max_leaf_nodes": 4,
+        "min_samples_leaf": 100,
+        "l2_regularization": 0.0,
+        "max_iter": 400
+      },
+      "valid": {
+        "log_loss": 0.5553544456612867,
+        "brier": 0.18892037882477178,
+        "n": 6380
+      }
+    }
+  },
+  "ablation": {
+    "elo_only": {
+      "features": [
+        "elo_gap",
+        "elo_prob_dog",
+        "elo_tie",
+        "dog_elo",
+        "fav_elo"
+      ],
+      "valid": {
+        "log_loss": 0.565422929561543,
+        "brier": 0.1926399159952347,
+        "n": 6380
+      }
+    },
+    "elo_plus_experience": {
+      "features": [
+        "elo_gap",
+        "elo_prob_dog",
+        "elo_tie",
+        "dog_elo",
+        "fav_elo",
+        "dog_log_prior",
+        "fav_log_prior",
+        "dog_provisional",
+        "fav_provisional"
+      ],
+      "valid": {
+        "log_loss": 0.5703721168516261,
+        "brier": 0.1946072465501402,
+        "n": 6380
+      }
+    },
+    "elo_plus_experience_form": {
+      "features": [
+        "elo_gap",
+        "elo_prob_dog",
+        "elo_tie",
+        "dog_elo",
+        "fav_elo",
+        "dog_log_prior",
+        "fav_log_prior",
+        "dog_provisional",
+        "fav_provisional",
+        "dog_win_rate_last10",
+        "fav_win_rate_last10",
+        "form_diff_last10",
+        "dog_point_margin_last10",
+        "fav_point_margin_last10",
+        "margin_diff_last10",
+        "dog_win_rate_365d",
+        "fav_win_rate_365d",
+        "dog_matches_365d",
+        "fav_matches_365d",
+        "dog_days_since_last",
+        "fav_days_since_last",
+        "dog_tournament_matches_before",
+        "fav_tournament_matches_before",
+        "dog_came_through_qualifying"
+      ],
+      "valid": {
+        "log_loss": 0.5563705217702339,
+        "brier": 0.1893276692981701,
+        "n": 6380
+      }
+    },
+    "full": {
+      "features": [
+        "elo_gap",
+        "elo_prob_dog",
+        "elo_tie",
+        "dog_elo",
+        "fav_elo",
+        "dog_log_prior",
+        "fav_log_prior",
+        "dog_provisional",
+        "fav_provisional",
+        "dog_win_rate_last10",
+        "fav_win_rate_last10",
+        "form_diff_last10",
+        "dog_point_margin_last10",
+        "fav_point_margin_last10",
+        "margin_diff_last10",
+        "dog_win_rate_365d",
+        "fav_win_rate_365d",
+        "dog_matches_365d",
+        "fav_matches_365d",
+        "dog_days_since_last",
+        "fav_days_since_last",
+        "dog_tournament_matches_before",
+        "fav_tournament_matches_before",
+        "dog_came_through_qualifying",
+        "dog_at_home",
+        "fav_at_home",
+        "h2h_n",
+        "h2h_dog_win_rate",
+        "round_rank",
+        "is_qualification",
+        "tier_level",
+        "is_ws"
+      ],
+      "valid": {
+        "log_loss": 0.5553544456612867,
+        "brier": 0.18892037882477178,
+        "n": 6380
+      }
+    }
+  },
+  "logreg_standardized_coefficients": null
+}

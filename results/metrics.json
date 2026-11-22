@@ -1,0 +1,240 @@
+{
+  "question": "Before a tournament day starts, which five singles matches should a scout prioritize to see the most upsets?",
+  "evaluation_type": "retrospective simulation on observed tournament-day slates (fixture announcement times unverified)",
+  "source": {
+    "repo": "https://github.com/SahilMotyar/bwf-match-data",
+    "revision": "0a6899162bf4b9639b76dcdbc0dca4c5d4800664"
+  },
+  "splits": {
+    "burn_in": [
+      2007
+    ],
+    "train": [
+      2008,
+      2022
+    ],
+    "valid": [
+      2023,
+      2024
+    ],
+    "holdout": 2025,
+    "rows": {
+      "train": 37419,
+      "valid": 6380,
+      "holdout": 3230,
+      "excluded_partial": 1378,
+      "burn_in": 1123
+    }
+  },
+  "upset_definition": "the player with the lower pre-match Elo (start of match day) wins; ties broken by fewer prior matches, then player_id",
+  "challenger": "gbt",
+  "challenger_params": {
+    "learning_rate": 0.08,
+    "max_leaf_nodes": 4,
+    "min_samples_leaf": 100,
+    "l2_regularization": 0.0,
+    "max_iter": 400
+  },
+  "holdout": {
+    "n_matches": 3230,
+    "upset_rate": 0.2931888544891641,
+    "elo": {
+      "log_loss": 0.558627707422142,
+      "brier": 0.19012260464989514,
+      "n": 3230
+    },
+    "challenger": {
+      "log_loss": 0.5558578450726652,
+      "brier": 0.1885458599138913,
+      "n": 3230
+    },
+    "logreg": {
+      "log_loss": 0.5501316123223098,
+      "brier": 0.18677913035024546,
+      "n": 3230
+    },
+    "gbt": {
+      "log_loss": 0.5558578450726652,
+      "brier": 0.1885458599138913,
+      "n": 3230
+    }
+  },
+  "five_pick": {
+    "slate_definition": "one tournament day, MS + WS together; eligible if >= 6 matches",
+    "picks_per_slate": 5,
+    "all_slates": 246,
+    "eligible_slates": 164,
+    "eligible_tournaments": 41,
+    "matches_in_eligible_slates": 2984,
+    "share_of_holdout_matches": 0.9238390092879257,
+    "upsets_in_eligible_slates": 879,
+    "elo_mean_upsets_per_5": 2.0853658536585367,
+    "elo_ci95": [
+      1.9575757575757575,
+      2.208588957055215
+    ],
+    "challenger_mean_upsets_per_5": 2.1341463414634148,
+    "challenger_ci95": [
+      1.9757575757575758,
+      2.2883435582822087
+    ],
+    "difference": 0.04878048780487809,
+    "difference_ci95": [
+      -0.07317073170731714,
+      0.1696969696969699
+    ],
+    "bootstrap": {
+      "unit": "tournament (all its days kept together), paired",
+      "reps": 10000,
+      "share_reps_challenger_better": 0.7596
+    },
+    "random_expected_per_5": 1.4673451095591492,
+    "oracle_per_5": 3.8048780487804876,
+    "total_hits": {
+      "elo": 342,
+      "challenger": 350
+    },
+    "slates_challenger_better": 36,
+    "slates_tied": 94,
+    "slates_elo_better": 34,
+    "pick_overlap_share": 0.7329268292682927
+  },
+  "validation_five_pick": {
+    "eligible_slates": 325,
+    "elo_mean": 2.1415384615384614,
+    "challenger_mean": 2.24,
+    "diff": 0.09846153846153882,
+    "ci95_diff": [
+      0.00914634146341431,
+      0.18598087416684975
+    ]
+  },
+  "by_discipline": {
+    "MS": {
+      "n_matches": 1756,
+      "upset_rate": 0.32574031890660593,
+      "elo": {
+        "log_loss": 0.604721391394593,
+        "brier": 0.2085256957809553,
+        "n": 1756
+      },
+      "challenger": {
+        "log_loss": 0.6013634735519019,
+        "brier": 0.20641362484144102,
+        "n": 1756
+      },
+      "five_pick": {
+        "eligible_slates": 117,
+        "matches_in_slates": 1446,
+        "elo_mean": 2.076923076923077,
+        "challenger_mean": 2.1794871794871793,
+        "diff": 0.1025641025641022,
+        "ci95_diff": [
+          -0.033071741093131345,
+          0.23076923076923084
+        ],
+        "n_tournaments": 40
+      }
+    },
+    "WS": {
+      "n_matches": 1474,
+      "upset_rate": 0.2544097693351425,
+      "elo": {
+        "log_loss": 0.5037155574522475,
+        "brier": 0.1681987050392156,
+        "n": 1474
+      },
+      "challenger": {
+        "log_loss": 0.501646255106899,
+        "brier": 0.16725970305311968,
+        "n": 1474
+      },
+      "five_pick": {
+        "eligible_slates": 104,
+        "matches_in_slates": 1124,
+        "elo_mean": 1.75,
+        "challenger_mean": 1.7692307692307692,
+        "diff": 0.019230769230769162,
+        "ci95_diff": [
+          -0.08181818181818179,
+          0.11881188118811892
+        ],
+        "n_tournaments": 40
+      }
+    }
+  },
+  "ablation": {
+    "elo_only": {
+      "holdout": {
+        "log_loss": 0.5585199641097097,
+        "brier": 0.18948863721214493,
+        "n": 3230
+      },
+      "valid": {
+        "log_loss": 0.565422929561543,
+        "brier": 0.1926399159952347,
+        "n": 6380
+      },
+      "holdout_five_pick_mean": 2.1341463414634148,
+      "diff_vs_elo": 0.04878048780487809,
+      "ci95_diff_vs_elo": [
+        -0.012195121951219523,
+        0.11042944785276054
+      ]
+    },
+    "elo_plus_experience": {
+      "holdout": {
+        "log_loss": 0.5615487860280022,
+        "brier": 0.19087609014073373,
+        "n": 3230
+      },
+      "valid": {
+        "log_loss": 0.5703721168516261,
+        "brier": 0.1946072465501402,
+        "n": 6380
+      },
+      "holdout_five_pick_mean": 2.1463414634146343,
+      "diff_vs_elo": 0.060975609756097615,
+      "ci95_diff_vs_elo": [
+        -0.03658536585365857,
+        0.14820950468540817
+      ]
+    },
+    "elo_plus_experience_form": {
+      "holdout": {
+        "log_loss": 0.5561476166233457,
+        "brier": 0.1886347362040127,
+        "n": 3230
+      },
+      "valid": {
+        "log_loss": 0.5563705217702339,
+        "brier": 0.1893276692981701,
+        "n": 6380
+      },
+      "holdout_five_pick_mean": 2.1341463414634148,
+      "diff_vs_elo": 0.04878048780487809,
+      "ci95_diff_vs_elo": [
+        -0.06707317073170738,
+        0.1707844022884672
+      ]
+    },
+    "full": {
+      "holdout": {
+        "log_loss": 0.5558578450726652,
+        "brier": 0.1885458599138913,
+        "n": 3230
+      },
+      "valid": {
+        "log_loss": 0.5553544456612867,
+        "brier": 0.18892037882477178,
+        "n": 6380
+      },
+      "holdout_five_pick_mean": 2.1341463414634148,
+      "diff_vs_elo": 0.04878048780487809,
+      "ci95_diff_vs_elo": [
+        -0.06666666666666687,
+        0.16972283813747235
+      ]
+    }
+  }
+}

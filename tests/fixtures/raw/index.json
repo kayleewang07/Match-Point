@@ -1,0 +1,30 @@
+[
+ {
+  "id": 9001,
+  "name": "Fixture Open",
+  "start_date": "2020-03-03 00:00:00",
+  "end_date": "2020-03-07 00:00:00",
+  "category": "Grand Prix"
+ },
+ {
+  "id": 9002,
+  "name": "Test Masters 2020",
+  "start_date": "2020-06-09 00:00:00",
+  "end_date": "2020-06-13 00:00:00",
+  "category": "BWF Tour Super 100"
+ },
+ {
+  "id": 9003,
+  "name": "Fixture Open",
+  "start_date": "2021-03-02 00:00:00",
+  "end_date": "2021-03-06 00:00:00",
+  "category": "Grand Prix"
+ },
+ {
+  "id": 9004,
+  "name": "Test Masters 2021",
+  "start_date": "2021-06-08 00:00:00",
+  "end_date": "2021-06-12 00:00:00",
+  "category": "BWF Tour Super 100"
+ }
+]

@@ -1,0 +1,30 @@
+{
+  "raw_rows": {
+    "MS": 28270,
+    "WS": 21372
+  },
+  "exact_duplicate_rows_dropped": 112,
+  "invalid_winner_rows_dropped": 0,
+  "same_player_both_sides_dropped": 0,
+  "tournament_editions": 577,
+  "editions_linked_to_index": 577,
+  "incomplete_score_matches": 904,
+  "score_winner_conflicts": 41,
+  "unparsed_scores": 0,
+  "round_unknown": 96,
+  "conflicting_natural_key_rows_dropped": 0,
+  "players": {
+    "MS": 2999,
+    "WS": 1851
+  },
+  "players_with_spelling_variants": 2,
+  "players_with_source_id_suffix": 14,
+  "clean_matches": {
+    "MS": 28216,
+    "WS": 21314
+  },
+  "date_range": [
+    "2007-01-16",
+    "2026-07-05"
+  ]
+}

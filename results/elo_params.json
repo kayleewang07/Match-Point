@@ -1,0 +1,209 @@
+{
+  "chosen": {
+    "k": 56,
+    "provisional_matches": 15,
+    "provisional_mult": 2.5
+  },
+  "grid": [
+    {
+      "k": 16,
+      "provisional_mult": 1.0,
+      "train_log_loss": 0.5915622826614841
+    },
+    {
+      "k": 16,
+      "provisional_mult": 1.5,
+      "train_log_loss": 0.5867626833823093
+    },
+    {
+      "k": 16,
+      "provisional_mult": 2.0,
+      "train_log_loss": 0.5827530138104
+    },
+    {
+      "k": 16,
+      "provisional_mult": 2.5,
+      "train_log_loss": 0.5793755146525322
+    },
+    {
+      "k": 16,
+      "provisional_mult": 3.0,
+      "train_log_loss": 0.5765159497716138
+    },
+    {
+      "k": 24,
+      "provisional_mult": 1.0,
+      "train_log_loss": 0.5763807884976225
+    },
+    {
+      "k": 24,
+      "provisional_mult": 1.5,
+      "train_log_loss": 0.57114321086106
+    },
+    {
+      "k": 24,
+      "provisional_mult": 2.0,
+      "train_log_loss": 0.5670569093331205
+    },
+    {
+      "k": 24,
+      "provisional_mult": 2.5,
+      "train_log_loss": 0.5638502191906459
+    },
+    {
+      "k": 24,
+      "provisional_mult": 3.0,
+      "train_log_loss": 0.5613443318421507
+    },
+    {
+      "k": 32,
+      "provisional_mult": 1.0,
+      "train_log_loss": 0.5668626825194596
+    },
+    {
+      "k": 32,
+      "provisional_mult": 1.5,
+      "train_log_loss": 0.561503351661713
+    },
+    {
+      "k": 32,
+      "provisional_mult": 2.0,
+      "train_log_loss": 0.55761702991346
+    },
+    {
+      "k": 32,
+      "provisional_mult": 2.5,
+      "train_log_loss": 0.5548279939810724
+    },
+    {
+      "k": 32,
+      "provisional_mult": 3.0,
+      "train_log_loss": 0.5529031166276681
+    },
+    {
+      "k": 40,
+      "provisional_mult": 1.0,
+      "train_log_loss": 0.5605979025652733
+    },
+    {
+      "k": 40,
+      "provisional_mult": 1.5,
+      "train_log_loss": 0.5553143686830571
+    },
+    {
+      "k": 40,
+      "provisional_mult": 2.0,
+      "train_log_loss": 0.5518015998654449
+    },
+    {
+      "k": 40,
+      "provisional_mult": 2.5,
+      "train_log_loss": 0.5495886517520554
+    },
+    {
+      "k": 40,
+      "provisional_mult": 3.0,
+      "train_log_loss": 0.5483939817309947
+    },
+    {
+      "k": 48,
+      "provisional_mult": 1.0,
+      "train_log_loss": 0.5564380716783572
+    },
+    {
+      "k": 48,
+      "provisional_mult": 1.5,
+      "train_log_loss": 0.5513742695878977
+    },
+    {
+      "k": 48,
+      "provisional_mult": 2.0,
+      "train_log_loss": 0.5483631678406591
+    },
+    {
+      "k": 48,
+      "provisional_mult": 2.5,
+      "train_log_loss": 0.5468452084887909
+    },
+    {
+      "k": 48,
+      "provisional_mult": 3.0,
+      "train_log_loss": 0.5464951692404524
+    },
+    {
+      "k": 56,
+      "provisional_mult": 1.0,
+      "train_log_loss": 0.5537529666608215
+    },
+    {
+      "k": 56,
+      "provisional_mult": 1.5,
+      "train_log_loss": 0.5490229796444019
+    },
+    {
+      "k": 56,
+      "provisional_mult": 2.0,
+      "train_log_loss": 0.546616353151534
+    },
+    {
+      "k": 56,
+      "provisional_mult": 2.5,
+      "train_log_loss": 0.5458907844889146
+    },
+    {
+      "k": 56,
+      "provisional_mult": 3.0,
+      "train_log_loss": 0.5464829327709939
+    },
+    {
+      "k": 64,
+      "provisional_mult": 1.0,
+      "train_log_loss": 0.552162537874083
+    },
+    {
+      "k": 64,
+      "provisional_mult": 1.5,
+      "train_log_loss": 0.5478614120344089
+    },
+    {
+      "k": 64,
+      "provisional_mult": 2.0,
+      "train_log_loss": 0.5461462440910709
+    },
+    {
+      "k": 64,
+      "provisional_mult": 2.5,
+      "train_log_loss": 0.5462982462094549
+    },
+    {
+      "k": 64,
+      "provisional_mult": 3.0,
+      "train_log_loss": 0.5479227774029963
+    },
+    {
+      "k": 80,
+      "provisional_mult": 1.0,
+      "train_log_loss": 0.5513633972220101
+    },
+    {
+      "k": 80,
+      "provisional_mult": 1.5,
+      "train_log_loss": 0.5481561501591099
+    },
+    {
+      "k": 80,
+      "provisional_mult": 2.0,
+      "train_log_loss": 0.548046941941922
+    },
+    {
+      "k": 80,
+      "provisional_mult": 2.5,
+      "train_log_loss": 0.5501860088342247
+    },
+    {
+      "k": 80,
+      "provisional_mult": 3.0,
+      "train_log_loss": 0.5541398001550581
+    }
+  ]
+}
