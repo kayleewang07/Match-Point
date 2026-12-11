@@ -1,7 +1,7 @@
 # Match Point: reproducible pipeline. Run `make all` after `make setup`.
 PY := .venv/bin/python
 
-.PHONY: setup db data ingest features train evaluate export eda pipeline test app demo all clean-db
+.PHONY: setup db data ingest features train evaluate export tableau eda pipeline test app demo all clean-db
 
 setup:            ## create virtualenv and install pinned dependencies
 	python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt && .venv/bin/pip install -q -e .
@@ -26,6 +26,9 @@ evaluate:         ## five-pick simulation, bootstrap CI, calibration -> results/
 
 export:           ## Pick Five demo JSON (results/ and docs/data/)
 	$(PY) -m matchpoint.export_demo
+
+tableau:          ## CSVs for the Tableau Public dashboard -> tableau/data/ (see tableau/README.md)
+	$(PY) -m matchpoint.export_tableau
 
 eda:              ## execute the EDA notebook in place
 	$(PY) -m jupyter nbconvert --to notebook --execute --inplace notebooks/eda.ipynb
