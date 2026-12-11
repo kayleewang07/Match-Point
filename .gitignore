@@ -11,3 +11,6 @@ data/interim/
 .DS_Store
 .claude/
 *.egg-info/
+
+# Tableau extracts (regenerate with `make tableau`; may contain match-level results)
+tableau/data/

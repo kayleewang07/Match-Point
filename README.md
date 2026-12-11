@@ -162,7 +162,7 @@ make demo
 `make app` launches the Streamlit "Pick Five" app. `make demo` serves the static GitHub Pages site at
 http://localhost:8765.
 
-### Tests (`tests/`, 25 tests on a synthetic fixture with no real BWF data)
+### Tests (`tests/`, 32 tests on synthetic fixtures with no real BWF data)
 * **Leakage:** changing every result after a cutoff leaves all earlier features and Elo unchanged; flipping a
   result on day D leaves every feature for day D unchanged (and changes later days, so the test has power).
 * **Pipeline:** integrity checks pass, reruns are identical, a load that breaks a foreign key rolls back.
@@ -170,16 +170,24 @@ http://localhost:8765.
 * **Evaluation:** exactly five picks from the same slate, deterministic tie-breaks, bootstrap sanity.
 * **Demo:** the exported JSON matches `metrics.json` and the per-day evaluation table, pre-reveal fields
   contain no outcomes, the static site uses only relative paths, and the Streamlit pick/reveal/reset flow works.
+* **Tableau export:** each list picks exactly five per eligible slate, predictions must join one-to-one with
+  their matches, player names are left out unless asked for, and slate totals must match `results/`.
+
+### Tableau Public dashboard
+`make tableau` writes four tidy CSVs (matches, slates, upset rates by Elo gap, calibration) to `tableau/data/`,
+after checking they reproduce the per-day results in `results/`. [`tableau/README.md`](tableau/README.md) walks
+through building and publishing the dashboard. The default export has no player names, so it is safe to publish.
 
 ## Repository layout
 ```
 sql/               01_schema.sql, 02_checks.sql, 03_features.sql   (readable, version-controlled SQL)
-src/matchpoint/    parse, ingest, elo, features, modeling, evaluate, export_demo
+src/matchpoint/    parse, ingest, elo, features, modeling, evaluate, export_demo, export_tableau
 notebooks/         eda.ipynb (executed) + build_eda.py
 app/               streamlit_app.py ("Pick Five")
 docs/              static GitHub Pages demo (index.html, app.js, styles.css, data/pick_five_demo.json)
 results/           metrics.json, model_selection.json, pick_five_demo.json, predictions, per-day table
 reports/           figures/, DATA_AUDIT.md, interview_walkthrough.md
+tableau/           Tableau Public build guide (data/ is generated and git-ignored)
 tests/             fixtures/ (synthetic) + focused tests
 ```
 
